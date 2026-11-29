@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "clarisse-wocjan-2005-permutation-criteria-classification",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/clarisse-wocjan-2005-permutation-criteria-classification",
-  "site_url": "https://papers.trureturing.org/clarisse-wocjan-2005-permutation-criteria-classification/",
   "doi": "10.5281/zenodo.24414702",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/clarisse-wocjan-2005-permutation-criteria-classification",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/clarisse-wocjan-2005-permutation-criteria-classification/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "clarisse-wocjan-2005-permutation-criteria-classification"
 }
